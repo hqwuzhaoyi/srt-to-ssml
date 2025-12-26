@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Cache
+.cache/
+
+# Output files
+*.mp3
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
